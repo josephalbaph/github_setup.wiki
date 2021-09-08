@@ -28,3 +28,11 @@ Lint only the updated files
 `npx lint-staged && npm run test`
 ### .lintstagedrc
 [.lintstagedrc](https://raw.githubusercontent.com/josephalbaph/husky-setup-git/master/.lintstagedrc)
+
+## Conventional Commit
+Enforces commit message conventions.
+## husky commit-message
+### commit-message
+`npx husky add .husky/commit-message 'echo "commit message"'`
+### replace commit-message
+[.husky/commit-msg](https://raw.githubusercontent.com/josephalbaph/husky-setup-git/master/.husky/commit-msg)
