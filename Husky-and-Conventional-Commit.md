@@ -1,4 +1,11 @@
 # Husky and Conventional Commit
+## References
+* [Tutorial Github project](https://github.com/leoroese/husky-setup-git/tree/start)
+* [MonoRepo repository](https://github.com/leoroese/blog-tube)
+* [Conventional commits](https://www.conventionalcommits.org)
+* [Husky npm](https://www.npmjs.com/package/husky)
+* [Commitizen](https://commitizen-tools.github.io/commitizen/)
+* [Git kracken](https://www.gitkraken.com/learn/git/git-flow)
 ## Setup Repository
 ### Clone git repository
 `git clone https://github.com/josephalbaph/husky-setup-git`
