@@ -13,4 +13,9 @@ npm i
 ## Setup Husky
 ### Change pre-commit last statement
 `npm run lint:fix && npm run test`
+
 `exit 1`
+### Activate husky by git commit
+`git add .`
+
+`git commit -m 'test'`
