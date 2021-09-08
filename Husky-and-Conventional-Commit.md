@@ -30,7 +30,8 @@ Lint only the updated files
 [.lintstagedrc](https://raw.githubusercontent.com/josephalbaph/husky-setup-git/master/.lintstagedrc)
 
 ## Conventional Commit
-Enforces commit message conventions.
+* Enforces commit message conventions.
+* [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 ## husky commit-message
 ### commit-message
 `npx husky add .husky/commit-message 'echo "commit message"'`
