@@ -29,11 +29,19 @@ Lint only the updated files
 ### .lintstagedrc
 [.lintstagedrc](https://raw.githubusercontent.com/josephalbaph/husky-setup-git/master/.lintstagedrc)
 
-## Conventional Commit
-* Enforces commit message conventions.
-* [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 ## husky commit-message
 ### commit-message
 `npx husky add .husky/commit-message 'echo "commit message"'`
 ### replace commit-message
 [.husky/commit-msg](https://raw.githubusercontent.com/josephalbaph/husky-setup-git/master/.husky/commit-msg)
+
+## Conventional Commit
+* Enforces commit message conventions.
+* [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
+### install commitizen
+`npm i commitizen -g`
+### initialize commitizen
+`commitizen init cz-conventional-changelog --save-dev --save-exact`
+### use git cz install of git commit
+`git cz`
+
