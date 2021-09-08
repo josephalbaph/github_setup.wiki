@@ -10,3 +10,7 @@ npm i
 ### add lint to package.json
 `    "lint": "eslint .",
 "lint:fix": "eslint --fix ."`
+## Setup Husky
+### Change pre-commit last statement
+`npm run lint:fix && npm run test`
+`exit 1`
