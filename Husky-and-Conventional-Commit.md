@@ -25,6 +25,6 @@ Lint only the updated files
 ### Install lint-staged
 `npm i --save-dev lint-staged`
 ### change pre-commit last line
-`npm run lint-staged && npm run test`
+`npx lint-staged && npm run test`
 ### .lintstagedrc
 [.lintstagedrc](https://raw.githubusercontent.com/josephalbaph/husky-setup-git/master/.lintstagedrc)
