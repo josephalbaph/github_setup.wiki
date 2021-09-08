@@ -9,4 +9,5 @@ npm i
 `npx husky-init && npm i`
 ### add lint to json
 `    "lint": "eslint .",
+
      "lint:fix": "eslint --fix ."`
