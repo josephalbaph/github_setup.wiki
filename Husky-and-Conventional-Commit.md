@@ -7,6 +7,6 @@ npm i
 ## Initialize Husky
 ### npx
 `npx husky-init && npm i`
-### add lint to json
+### add lint to package.json
 `    "lint": "eslint .",
-"lint:fix": "eslint --fix ."`
+"lint:fix": "eslint --fix .`
