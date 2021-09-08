@@ -19,3 +19,10 @@ npm i
 `git add .`
 
 `git commit -m 'test'`
+
+## lint-stage
+Lint only the updated files
+### Install lint-staged
+`npm i --save-dev lint-staged`
+### change pre-commit last line
+`npm run lint-staged && npm run test`
